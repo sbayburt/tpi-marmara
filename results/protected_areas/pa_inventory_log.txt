@@ -1,0 +1,117 @@
+records: 124 (122 OSM polygons + 2 WDPA Ramsar polygons)
+  excluded  municipal park ('natural life park')     1
+  excluded  no name in OpenStreetMap                 25
+  excluded  outside Türkiye (Bulgaria or Greece)     6
+  excluded  recreation area, urban forest or resea   10
+  excluded  visitor attraction (butterfly farm)      1
+  excluded  wildlife breeding station (facility)     1
+  retained  HIST                                     1
+  retained  MNP                                      1
+  retained  NCA                                      3
+  retained  NP                                       6
+  retained  NS                                       20
+  retained  NatP                                     34
+  retained  RAM                                      3
+  retained  SEPA                                     2
+  retained  WDA                                      7
+  retained  WETN                                     2
+  retained  WH                                       1
+retained: 80 (terrestrial 77, marine 3); excluded: 44
+retained terrestrial polygons without an itemised official record: ['Sülüklü Göl Doğa Koruma Alanı', 'Bursa Karacabey Karadağı-Ovakorusu Yaban Hayatı Geliştirme Sahası', 'Balıkesir-Kütahya Akdağ Yaban Hayatı Geliştirme Sahası', 'Kocaeli Kandıra Seyrek Yaban Hayatı Geliştirme Sahası']
+== as_published_105
+   inside     land 3.56% valid 4207 (4.78%) mean 0.0901 mass 3.52% high 3 (0.15%)
+   within1km  land 4.90% valid 6429 (7.30%) mean 0.0972 mass 5.81% high 51 (2.53%)
+   within3km  land 8.26% valid 11863 (13.47%) mean 0.1084 mass 11.95% high 227 (11.27%)
+== verified_77
+   inside     land 3.53% valid 4134 (4.69%) mean 0.0901 mass 3.46% high 3 (0.15%)
+   within1km  land 4.84% valid 6218 (7.06%) mean 0.0959 mass 5.54% high 51 (2.53%)
+   within3km  land 8.08% valid 11035 (12.53%) mean 0.1063 mass 10.90% high 203 (10.08%)
+== verified_plus_unnamed
+   inside     land 3.56% valid 4206 (4.77%) mean 0.0901 mass 3.52% high 3 (0.15%)
+   within1km  land 4.88% valid 6390 (7.25%) mean 0.0971 mass 5.77% high 51 (2.53%)
+   within3km  land 8.19% valid 11647 (13.22%) mean 0.1055 mass 11.42% high 203 (10.08%)
+== verified_without_natural_sites
+   inside     land 3.42% valid 3947 (4.48%) mean 0.0897 mass 3.29% high 3 (0.15%)
+   within1km  land 4.65% valid 5850 (6.64%) mean 0.0909 mass 4.94% high 23 (1.14%)
+   within3km  land 7.78% valid 10277 (11.66%) mean 0.0968 mass 9.25% high 96 (4.77%)
+surface: valid 88102, high 2014, mean 0.1221; region land cells 772484
+National parks                                             polygons  6 (in region  4, with valid cells  2) land 1.13% valid   971 (1.10%) mean 0.103 max 0.489 mass 0.93% high 0
+Nature parks                                               polygons 34 (in region 25, with valid cells 14) land 0.17% valid   454 (0.52%) mean 0.065 max 0.966 mass 0.27% high 3
+Wildlife development areas                                 polygons  7 (in region  5, with valid cells  4) land 1.02% valid   764 (0.87%) mean 0.092 max 0.429 mass 0.65% high 0
+Ramsar sites and wetlands of national importance           polygons  5 (in region  5, with valid cells  3) land 0.92% valid   196 (0.22%) mean 0.033 max 0.106 mass 0.06% high 0
+Gallipoli Historical Site and Troy World Heritage property polygons  2 (in region  2, with valid cells  2) land 0.69% valid  1580 (1.79%) mean 0.094 max 0.540 mass 1.38% high 0
+Natural sites (Marmara Island, Erdek and Bandırma only)    polygons 20 (in region 12, with valid cells  8) land 0.11% valid   187 (0.21%) mean 0.099 max 0.573 mass 0.17% high 0
+Nature conservation areas                                  polygons  3 (in region  0, with valid cells  0) land 0.00% valid     0 (0.00%) mean - max - mass 0.00% high 0
+overlap between regimes: {"cells_ge1": 27790, "cells_ge2": 4129, "region_land_ge1": 27250, "region_land_ge2": 3961, "valid_ge1": 4134, "valid_ge2": 18, "high_ge2": 0, "pairs": [{"a": "NP", "b": "WET", "cells": 3245, "region_land": 3245, "valid": 0}, {"a": "NP", "b": "HIST", "cells": 2, "region_land": 2, "valid": 2}, {"a": "WDA", "b": "WET", "cells": 882, "region_land": 714, "valid": 16}]}
+   overlap  3245 cells (   0 valid): Kuşcenneti Millî Parkı × Manyas
+   overlap  3054 cells ( 180 valid): Uluabat Gölü Sulak Alanı × Lake Uluabat
+   overlap   594 cells (  16 valid): Kocaçay Deltası Sulak Alanı Koruma Alanı × Bursa Karacabey Karadağı-Ovakorusu Yaban Hayatı Geliştirme Sahası
+   overlap   288 cells (   0 valid): Acarlar Longozu × Sakarya Kaynarca Acarlar Gölü Yaban Hayatı Geliştirme Sahası
+   overlap     2 cells (   2 valid): Troya Tarihî Millî Parkı × Troya'nın Arkeolojik Alanı
+polygon-level overlap: {'cells_ge1': 27790, 'cells_ge2': 7183, 'valid_ge1': 4134, 'valid_ge2': 198, 'region_land_ge1': 27250, 'region_land_ge2': 7015}
+Marmara Denizi ve Adalar Özel Çevre Koruma Bölgesi   land 1.10% valid 3838 (4.36%) mean 0.182 mass 6.50% high 212 (10.53%) | ∩ terrestrial: valid 209, high 3
+Saros Körfezi Özel Çevre Koruma Bölgesi              land 0.38% valid 1008 (1.14%) mean 0.090 mass 0.84% high 0 (0.00%) | ∩ terrestrial: valid 0, high 0
+Kuzey Ege Deniz Milli Parkı                          land 0.00% valid 4 (0.00%) mean 0.146 mass 0.01% high 0 (0.00%) | ∩ terrestrial: valid 1, high 0
+high-pressure cells inside: Değirmenburnu Tabiat Parkı 3 Adalar
+high cells within 1000 m outside the polygons: 48; nearest designation: Değirmenburnu Tabiat Parkı 20; 17 Nolu Cay Bahçeleri Mevkii Doğal 15; Paşabayırı Mevkii Doğal Sit Alanı 11; Seyitgazi Tepesi Doğal Sit Alanı 2
+high cells within 3000 m outside the polygons: 200; nearest designation: Paşabayırı Mevkii Doğal Sit Alanı 72; Çanakkale Savaşları Gelibolu Tarih 41; Değirmenburnu Tabiat Parkı 38; 17 Nolu Cay Bahçeleri Mevkii Doğal 33; Uludağ Millî Parkı 13; Seyitgazi Tepesi Doğal Sit Alanı 2; Danişment Tabiat Parkı 1
+NP    listed in 11 provinces  7 | in window  5 | in inventory  5 | official area in window 223475 ha, in inventory 223475 ha (100%) | area not stated for 0
+NatP  listed in 11 provinces 59 | in window 50 | in inventory 28 | official area in window 10326 ha, in inventory 7736 ha (75%) | area not stated for 2
+       missing: Avcıkoru Tabiat Parkı; Dilburnu Tabiat Parkı; Fatih Sultan Mehmet Tabiat Parkı; Hacetderesi Tabiat Parkı; Marmaracık Koyu Tabiat Parkı; Mihrabat Tabiat Parkı; Kağıthane Hasdal Tabiat Parkı; Gaziler Dağı Tabiat Parkı; Eriklitepe Tabiat Parkı; İl Ormanı Tabiat Parkı; Poyrazlar Tabiat Parkı; Suuçtu Tabiat Parkı; Delmece Yaylası Tabiat Parkı; Harmankaya Tabiat Parkı; Ortaburun Tabiat Parkı; Karlık Yaylası Tabiat Parkı; Kınık Şelalesi Tabiat Parkı; Erikli Tabiat Parkı; Denizgöründü Tabiat Parkı; Kartaltepe Tabiat Parkı; Gökçetepe Tabiat Parkı; Vakıf Tabiat Parkı
+NCA   listed in 11 provinces  3 | in window  1 | in inventory  0 | official area in window 46 ha, in inventory 0 ha (0%) | area not stated for 0
+       missing: Beykoz Göknarlık Tabiatı Koruma Alanı
+NM    listed in 11 provinces  4 | in window  3 | in inventory  0 | official area in window 0 ha, in inventory 0 ha (0%) | area not stated for 2
+       missing: Subaşı Havuzlar Çınarı Tabiat Anıtı; Doğançay Şelalesi Tabiat Anıtı; Karagöl Yaylası Sarıçam Tabiat Anıtı
+WDA   listed in 11 provinces  4 | in window  3 | in inventory  3 | official area in window 2517 ha, in inventory 2517 ha (100%) | area not stated for 2
+RAM   listed in 11 provinces  2 | in window  2 | in inventory  2 | official area in window 20400 ha, in inventory 20400 ha (100%) | area not stated for 1
+WETN  listed in 11 provinces  6 | in window  5 | in inventory  2 | official area in window 134973 ha, in inventory 34550 ha (26%) | area not stated for 0
+       missing: İznik Gölü Sulak Alanı; Gönen Deltası Sulak Alanı; Meriç Deltası Sulak Alanı
+WETL  listed in 11 provinces 11 | in window  8 | in inventory  0 | official area in window 9331 ha, in inventory 0 ha (0%) | area not stated for 2
+       missing: İzmit Körfezi Sulak Alanı; Hersek Lagünü; Melen Gölü; Beşgöller; Çardak Lagünü; Kumkale Deltası; Suvla Tuz Gölü; Kavak Deltası
+SEPA  listed in 11 provinces  2 | in window  2 | in inventory  2 | official area in window 1297017 ha, in inventory 1297017 ha (100%) | area not stated for 0
+OSM polygon area / official area for 44 matched sites: median 103%, IQR 98-128%, within ±25%: 25, within ±50%: 30
+   sites of 100 ha or more: n=22, median 102%, within ±25%: 20, range 78-131% | smaller sites: n=22, median 123%, within ±25%: 5, range 19-590%
+         19%  Suadiye Tabiat Parkı                             OSM 7.0 ha, official 37.0 ha
+         26%  Göktürk Göleti Tabiat Parkı                      OSM 20.9 ha, official 79.2 ha
+         38%  Danişment Tabiat Parkı                           OSM 13.0 ha, official 34.0 ha
+         42%  Çamlıköy Tabiat Parkı                            OSM 37.6 ha, official 88.5 ha
+         46%  Neşet Suyu Tabiat Parkı                          OSM 31.2 ha, official 67.5 ha
+         71%  Büyükada Tabiat Parkı                            OSM 3.2 ha, official 4.5 ha
+         77%  Elmasburnu Tabiat Parkı                          OSM 10.2 ha, official 13.3 ha
+         78%  Kuzuyayla Tabiat Parkı                           OSM 85.2 ha, official 109.7 ha
+         80%  Şamlar Tabiat Parkı                              OSM 267.9 ha, official 335.0 ha
+         97%  Kasatura Körfezi Doğa Koruma Alanı               OSM 320.0 ha, official 329.0 ha
+         97%  Polonezköy Tabiat Parkı                          OSM 2852.9 ha, official 2931.3 ha
+         98%  Kazdağı Millî Parkı                              OSM 20591.4 ha, official 20934.8 ha
+         99%  Kazdağı Göknarı Doğa Koruma Alanı                OSM 251.4 ha, official 254.2 ha
+        100%  Saros Körfezi Özel Çevre Koruma Bölgesi          OSM 72863.4 ha, official 72984.1 ha
+        100%  Kuzey Ege Deniz Milli Parkı                      OSM 174178.4 ha, official 174214.0 ha
+        100%  Marmara Denizi ve Adalar Özel Çevre Koruma Bölge OSM 1224010.9 ha, official 1224033.0 ha
+        100%  Bolu Göynük Kapıormanı Yaban Hayatı Geliştirme S OSM 21927.1 ha, official 21896.2 ha
+        101%  Uludağ Millî Parkı                               OSM 12942.9 ha, official 12762.0 ha
+        102%  Troya Tarihî Millî Parkı                         OSM 13751.5 ha, official 13517.2 ha
+        102%  Harmankaya Kanyonu Tabiat Parkı                  OSM 405.2 ha, official 397.6 ha
+        102%  Parkorman Tabiat Parkı                           OSM 151.5 ha, official 148.1 ha
+        103%  Kirazlıbent Tabiat Parkı                         OSM 19.6 ha, official 19.1 ha
+        104%  Türkmenbaşı Tabiat Parkı                         OSM 5.8 ha, official 5.6 ha
+        104%  Beşkayalar Tabiat Parkı                          OSM 1146.5 ha, official 1099.0 ha
+        106%  Gala Gölü Millî Parkı                            OSM 6257.0 ha, official 5923.5 ha
+        108%  Ayvat Bendi Tabiat Parkı                         OSM 54.1 ha, official 50.0 ha
+        109%  Sakarya Kaynarca Acarlar Gölü Yaban Hayatı Geliş OSM 2732.5 ha, official 2517.0 ha
+        109%  İğneada Longoz Ormanları Millî Parkı             OSM 3450.1 ha, official 3155.0 ha
+        115%  Ormanya Tabiat Parkı                             OSM 218.0 ha, official 189.8 ha
+        116%  Danamandıra Tabiat Parkı                         OSM 441.6 ha, official 381.0 ha
+        119%  Fatih Çeşmesi Tabiat Parkı                       OSM 35.2 ha, official 29.5 ha
+        127%  Ballıkayalar Tabiat Parkı                        OSM 2033.2 ha, official 1603.0 ha
+        127%  Göztepe Tabiat Parkı                             OSM 75.1 ha, official 59.0 ha
+        131%  Kuşcenneti Millî Parkı                           OSM 22377.4 ha, official 17058.4 ha
+        145%  Kömürcü Bendi Tabiat Parkı                       OSM 4.2 ha, official 2.9 ha
+        153%  Irmak Tabiat Parkı                               OSM 15.3 ha, official 10.0 ha
+        179%  Değirmenburnu Tabiat Parkı                       OSM 22.0 ha, official 12.3 ha
+        198%  Kavaklımeşe Korusu Tabiat Parkı                  OSM 70.5 ha, official 35.5 ha
+        207%  Küçükelmalı Tabiat Parkı                         OSM 128.4 ha, official 61.9 ha
+        257%  Bentler Tabiat Parkı                             OSM 41.9 ha, official 16.3 ha
+        337%  Mehmet Akif Ersoy Tabiat Parkı                   OSM 77.9 ha, official 23.1 ha
+        363%  Falih Rıfkı Atay Tabiat Parkı                    OSM 59.3 ha, official 16.3 ha
+        422%  Ayazma pınarı doğa parkı                         OSM 24.7 ha, official 5.8 ha
+        590%  Değirmen Boğazı Tabiat Parkı                     OSM 146.8 ha, official 24.9 ha

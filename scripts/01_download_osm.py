@@ -3,7 +3,8 @@
 01_download_osm.py — retrieve seven POI layers from OpenStreetMap.
 
 Queries the Overpass API layer by layer for the Marmara bounding box,
-reduces polygon/way features to centroids, and writes one GeoPackage
+represents ways and relations by the centre point returned by
+'out center', and writes one GeoPackage
 per indicator to data/raw/.
 
 Run:  python scripts/01_download_osm.py
@@ -16,20 +17,20 @@ import geopandas as gpd
 import pandas as pd
 from shapely.geometry import Point
 
-from config import (RAW, BBOX, OVERPASS_MIRRORS, OSM_QUERIES,
+from config import (RAW, BBOX, OVERPASS_MIRRORS, OSM_QUERIES, OVERPASS_TIMEOUT_S,
                     CRS_GEOGRAPHIC, banner)
 
-HEADERS = {"User-Agent": "TPI-Marmara/1.0 (academic research; contact via GitHub)"}
+HEADERS = {"User-Agent": "TPI-Marmara/1.3 (academic research)", "Accept": "application/json"}
 
 
-def build_query(selector: str) -> str:
-    """Assemble an Overpass QL query for nodes, ways and relations."""
+def build_query(selectors) -> str:
+    """Assemble an Overpass QL query for nodes, ways and relations (one or more selectors)."""
     s, w, n, e = BBOX
     parts = []
-    for sel in selector.split("|"):
+    for sel in selectors:
         for kind in ("node", "way", "relation"):
             parts.append(f"{kind}{sel}({s},{w},{n},{e});")
-    return f"[out:json][timeout:180];({''.join(parts)});out center;"
+    return f"[out:json][timeout:{OVERPASS_TIMEOUT_S}];({''.join(parts)});out center;"
 
 
 def fetch(query: str, retries: int = 3):
@@ -37,7 +38,7 @@ def fetch(query: str, retries: int = 3):
     for attempt in range(retries):
         url = OVERPASS_MIRRORS[attempt % len(OVERPASS_MIRRORS)]
         try:
-            r = requests.post(url, data={"data": query}, headers=HEADERS, timeout=200)
+            r = requests.post(url, data=query.encode("utf-8"), headers=HEADERS, timeout=OVERPASS_TIMEOUT_S)
             if r.status_code == 200:
                 return r.json()
             if r.status_code in (429, 504):
@@ -53,7 +54,7 @@ def fetch(query: str, retries: int = 3):
 
 
 def to_points(payload) -> gpd.GeoDataFrame:
-    """Convert an Overpass response to a point GeoDataFrame (centroids for ways)."""
+    """Convert an Overpass response to a point GeoDataFrame (centre points for ways and relations)."""
     rows = []
     for el in (payload or {}).get("elements", []):
         if el.get("type") == "node":

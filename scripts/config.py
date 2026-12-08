@@ -80,23 +80,28 @@ SCENARIOS = {
 }
 
 # ------------------------------------------------- Overpass API queries
-# Bounding box for the Marmara Region: south, west, north, east
-BBOX = (39.5, 25.6, 42.2, 31.5)
+# Bounding box of the retrieval (south, west, north, east); the analysis grid is the UTM rectangle that bounds it.
+# These are the values used on 26 June 2026 for the published layers (see Online Resource 2 of the paper).
+BBOX = (39.8, 26.0, 41.5, 30.5)
+OVERPASS_TIMEOUT_S = 900
 
-OVERPASS_URL = "https://overpass-api.de/api/interpreter"
+OVERPASS_URL = "https://lz4.overpass-api.de/api/interpreter"
 OVERPASS_MIRRORS = [
+    "https://lz4.overpass-api.de/api/interpreter",
     "https://overpass-api.de/api/interpreter",
     "https://overpass.kumi.systems/api/interpreter",
 ]
 
+# One filter per layer, applied to nodes, ways and relations ("out center").  These are exactly the filters of the
+# published layers; release v1.2.1 listed broader filters (cafés, guest houses, historic=*) that were not used.
 OSM_QUERIES = {
-    "hotels":      '["tourism"~"^(hotel|motel|guest_house|hostel|apartment)$"]',
-    "beaches":     '["natural"="beach"]',
-    "restaurants": '["amenity"~"^(restaurant|cafe)$"]',
-    "marinas":     '["leisure"="marina"]',
-    "camping":     '["tourism"~"^(camp_site|caravan_site)$"]',
-    "museums":     '["tourism"~"^(museum|artwork)$"]|["historic"]',
-    "ferry_piers": '["amenity"="ferry_terminal"]',
+    "hotels":      ['["tourism"="hotel"]'],
+    "beaches":     ['["natural"="beach"]'],
+    "restaurants": ['["amenity"="restaurant"]'],
+    "marinas":     ['["leisure"="marina"]'],
+    "camping":     ['["tourism"~"camp_site|caravan_site"]'],
+    "museums":     ['["tourism"="museum"]'],
+    "ferry_piers": ['["amenity"="ferry_terminal"]'],
 }
 
 # --------------------------------------------------- Marmara provinces
@@ -107,7 +112,8 @@ MARMARA_PROVINCES = [
 
 # ---------------------------------------------------- district filters
 MIN_DISTRICT_AREA_KM2 = 1.0       # discard sliver polygons below this
-MIN_TPI_CELLS = 20                # district must contain at least this many non-zero cells
+MIN_TPI_CELLS = 1                 # the published analysis keeps every district unit with at least one valid cell (128 units);
+                                  # release v1.2.1 used 20, which drops two units (Kaynarca, Gürsu)
 
 # ------------------------------------------------ spatial statistics
 N_PERMUTATIONS = 9999

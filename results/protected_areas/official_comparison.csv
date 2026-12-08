@@ -1,0 +1,101 @@
+﻿designation_category,official_name,province,district,official_area_ha,designation_year,official_source_key,position_relative_to_analysis_window,in_inventory,inventory_record_ids,note
+National park (Law No. 2873),Uludağ Millî Parkı,Bursa,"Osmangazi, Kestel, Yıldırım",12762,1961,BUR24,inside,yes,way/126629460,
+National park (Law No. 2873),Kuşcenneti Millî Parkı,Balıkesir,"Bandırma, Manyas, Gönen",17058.4,,BAL25,inside,yes,relation/1715007,boundary enlarged to the whole lake in 2005; lies within the Lake Manyas (Kuş) Ramsar site
+National park (Law No. 2873),Troya Tarihî Millî Parkı,Çanakkale,—,13517.2,,CAN25,inside,yes,way/126646011,
+National park (Law No. 2873),Gala Gölü Millî Parkı,Edirne,"Enez, İpsala",5923.49,2005,EDI25,inside,yes,way/126625397,boundary revised in 2020; lies within the Meriç Delta wetland
+National park (Law No. 2873),Kazdağı Millî Parkı,Balıkesir,Edremit,20934.83,1993,BAL25,outside,yes,relation/1715819,
+National park (Law No. 2873),İğneada Longoz Ormanları Millî Parkı,Kırklareli,Demirköy,3155,2007,KIR25,outside,yes,relation/1715854,
+Marine national park (Law No. 2873),Kuzey Ege Deniz Millî Parkı,"Çanakkale, Tekirdağ",—,174214,2026,PD11627,inside,yes,way/1550497166,marine; declared after the reference year of the provincial reports
+Historical Site (Law No. 6546),Çanakkale Savaşları Gelibolu Tarihî Alanı,Çanakkale,—,,2014,LAW6546,inside,yes,relation/1715983,Gelibolu Peninsula Historical National Park from 1973 to 2014
+World Heritage property,Archaeological Site of Troy,Çanakkale,—,,1998,WHC849,inside,yes,way/423938794,lies within Troya Historical National Park
+Nature park (Law No. 2873),Avcıkoru Tabiat Parkı,İstanbul,Şile,649.0,2011,IST24,inside,no,,
+Nature park (Law No. 2873),Ayvadbendi Tabiat Parkı,İstanbul,Sarıyer,50,2011,IST24,inside,yes,way/1356063070,
+Nature park (Law No. 2873),Bentler Tabiat Parkı,İstanbul,Sarıyer,16.3,2011,IST24,inside,yes,way/1356060150,
+Nature park (Law No. 2873),Büyükada Tabiat Parkı,İstanbul,Adalar,4.45,2011,IST24,inside,yes,way/1551817183,
+Nature park (Law No. 2873),Çilingoz Tabiat Parkı,İstanbul,Çatalca,17.75,2011,IST24,at the northern limit (outside),no,,"on the Black Sea shore at about 41.52° N, just north of the analysis window"
+Nature park (Law No. 2873),Danamandıra Tabiat Parkı,İstanbul,Silivri,381,2015,IST24,inside,yes,way/706667093,
+Nature park (Law No. 2873),Değirmenburnu Tabiat Parkı,İstanbul,Adalar,12.28,2011,IST24,inside,yes,way/236932784,
+Nature park (Law No. 2873),Dilburnu Tabiat Parkı,İstanbul,Adalar,6.88,2011,IST24,inside,no,,
+Nature park (Law No. 2873),Elmasburnu Tabiat Parkı,İstanbul,Beykoz,13.34,2011,IST24,inside,yes,way/1118335213,
+Nature park (Law No. 2873),Falih Rıfkı Atay Tabiat Parkı,İstanbul,Sarıyer,16.33,2011,IST24,inside,yes,way/1356249624,
+Nature park (Law No. 2873),Fatih Çeşmesi Tabiat Parkı,İstanbul,Sarıyer,29.5,2011,IST24,inside,yes,relation/18639532,
+Nature park (Law No. 2873),Fatih Sultan Mehmet Tabiat Parkı,İstanbul,Sarıyer,111.85,2011,IST24,inside,no,,
+Nature park (Law No. 2873),Göktürk Göleti Tabiat Parkı,İstanbul,Eyüpsultan,79.16,2011,IST24,inside,yes,relation/20385142,
+Nature park (Law No. 2873),Göztepe Tabiat Parkı,İstanbul,Beykoz,59.03,2013,IST24,inside,yes,way/1184809110,
+Nature park (Law No. 2873),Hacetderesi Tabiat Parkı,İstanbul,Tuzla,16.01,2012,IST24,inside,no,,
+Nature park (Law No. 2873),Irmak Tabiat Parkı,İstanbul,Sarıyer,10,2011,IST24,inside,yes,way/1356062443,
+Nature park (Law No. 2873),Kirazlıbent Tabiat Parkı,İstanbul,Sarıyer,19.14,2011,IST24,inside,yes,relation/18639559,
+Nature park (Law No. 2873),Kömürcübent Tabiat Parkı,İstanbul,Sarıyer,2.9,2011,IST24,inside,yes,way/1330251746,
+Nature park (Law No. 2873),Marmaracık Koyu Tabiat Parkı,İstanbul,Sarıyer,27.37,2011,IST24,inside,no,,lies within the Sarıyer Feneryolu Wildlife Development Area
+Nature park (Law No. 2873),Mehmet Akif Ersoy Tabiat Parkı,İstanbul,Sarıyer,23.14,2011,IST24,inside,yes,relation/20234873,
+Nature park (Law No. 2873),Mihrabat Tabiat Parkı,İstanbul,Beykoz,20.12,2011,IST24,inside,no,,
+Nature park (Law No. 2873),Neşetsuyu Tabiat Parkı,İstanbul,Sarıyer,67.47,2011,IST24,inside,yes,way/1356249623,
+Nature park (Law No. 2873),Türkmenbaşı Tabiat Parkı,İstanbul,Sarıyer,5.6,1998,IST24,inside,yes,relation/20234870,
+Nature park (Law No. 2873),Park Ormanı Tabiat Parkı,İstanbul,Sarıyer,148.12,2008,IST24,inside,yes,relation/20234872,
+Nature park (Law No. 2873),Polonezköy Tabiat Parkı,İstanbul,Beykoz,2931.32,1994,IST24,inside,yes,relation/20448972,
+Nature park (Law No. 2873),Şamlar Tabiat Parkı,İstanbul,Arnavutköy,335,2011,IST24,inside,yes,relation/20065162,
+Nature park (Law No. 2873),Kağıthane Hasdal Tabiat Parkı,İstanbul,"Eyüpsultan, Sarıyer, Kağıthane",362.64,2024,IST24,inside,no,,
+Nature park (Law No. 2873),Ballıkayalar Tabiat Parkı,Kocaeli,"Gebze, Dilovası",1603,,KOC24,inside,yes,relation/13794225,
+Nature park (Law No. 2873),Beşkayalar Tabiat Parkı,Kocaeli,"Başiskele, Gölcük",1099,,KOC24,inside,yes,relation/2125130,
+Nature park (Law No. 2873),Kuzuyayla Tabiat Parkı,Kocaeli,Kartepe,109.7,,KOC24,inside,yes,way/1081156428,
+Nature park (Law No. 2873),Suadiye Tabiat Parkı,Kocaeli,Kartepe,36.98,,KOC24,inside,yes,way/1055527419,
+Nature park (Law No. 2873),Ormanya Tabiat Parkı,Kocaeli,Kartepe,189.8,,KOC24,inside,yes,way/635508365,
+Nature park (Law No. 2873),Gaziler Dağı Tabiat Parkı,Kocaeli,Gebze,104,,KOC24,inside,no,,
+Nature park (Law No. 2873),Eriklitepe Tabiat Parkı,Kocaeli,Gölcük,63,,KOC24,inside,no,,
+Nature park (Law No. 2873),İl Ormanı Tabiat Parkı,Sakarya,"Sapanca, Arifiye",103,2011,SAK25,inside,no,,
+Nature park (Law No. 2873),Poyrazlar Tabiat Parkı,Sakarya,Adapazarı,231,2011,SAK25,inside,no,,
+Nature park (Law No. 2873),Kuzuluk Tabiat Parkı,Sakarya,Akyazı,11.85,2011,SAK25,outside,no,,
+Nature park (Law No. 2873),Sadağı Kanyonu Tabiat Parkı,Bursa,Orhaneli,,,BUR24,inside,yes,way/431791573,
+Nature park (Law No. 2873),Suuçtu Tabiat Parkı,Bursa,Mustafakemalpaşa,,2011,BUR24,inside,no,,the park and its surroundings are also a first-degree natural site
+Nature park (Law No. 2873),Delmece Yaylası Tabiat Parkı,Yalova,"Çınarcık, Armutlu",49.57,2011,YAL25,inside,no,,
+Nature park (Law No. 2873),Harmankaya Tabiat Parkı,Yalova,Termal,3.6,2011,YAL25,inside,no,,
+Nature park (Law No. 2873),Ortaburun Tabiat Parkı,Yalova,Çınarcık,152.67,2023,YAL25,inside,no,,
+Nature park (Law No. 2873),Karlık Yaylası Tabiat Parkı,Yalova,Çınarcık,34.41,2023,YAL25,inside,no,,
+Nature park (Law No. 2873),Küçükelmalı Tabiat Parkı,Bilecik,Pazaryeri,61.9,2011,BIL25,inside,yes,way/727049334,
+Nature park (Law No. 2873),Harmankaya Kanyonu Tabiat Parkı,Bilecik,"Yenipazar, İnhisar",397.6,2012,BIL25,inside,yes,way/1023310524,inside the analysis window but outside the 128 district units
+Nature park (Law No. 2873),Kınık Şelalesi Tabiat Parkı,Bilecik,Merkez,111.1,2018,BIL25,inside,no,,
+Nature park (Law No. 2873),Erikli Tabiat Parkı,Bilecik,Bozüyük,67.4,2018,BIL25,inside,no,,location taken from the district; close to the southern limit of the window
+Nature park (Law No. 2873),Ayvalık Adaları Tabiat Parkı,Balıkesir,Ayvalık,19624.27,1995,BAL25,outside,yes,relation/2125129; way/274952769,also a first-degree natural site
+Nature park (Law No. 2873),Sarımsaklı Tabiat Parkı,Balıkesir,Ayvalık,1.84,2011,BAL25,outside,no,,
+Nature park (Law No. 2873),Değirmenboğazı Tabiat Parkı,Balıkesir,Karesi,24.89,2011,BAL25,outside,yes,relation/16382435,
+Nature park (Law No. 2873),Darıdere Tabiat Parkı,Balıkesir,Edremit,10.44,2011,BAL25,outside,no,,
+Nature park (Law No. 2873),Ayazmapınarı Tabiat Parkı,Çanakkale,Bayramiç,5.85,,CAN25,outside,yes,way/1007325842,
+Nature park (Law No. 2873),Denizgöründü Tabiat Parkı,Çanakkale,Merkez,86.5,,CAN25,inside,no,,
+Nature park (Law No. 2873),Çamlıkoy Tabiat Parkı,Tekirdağ,Saray,88.54,,TEK25,outside,yes,way/706504710,
+Nature park (Law No. 2873),Kartaltepe Tabiat Parkı,Tekirdağ,"Şarköy, Süleymanpaşa",254.0,2014,TEK25,inside,no,,
+Nature park (Law No. 2873),Gökçetepe Tabiat Parkı,Edirne,Keşan,108.6,2011,EDI25,inside,no,,
+Nature park (Law No. 2873),Danişment Tabiat Parkı,Edirne,Keşan,34,,EDI25,inside,yes,way/1485270789,
+Nature park (Law No. 2873),Vakıf Tabiat Parkı,Edirne,Enez,26.78,2018,EDI25,inside,no,,
+Nature park (Law No. 2873),Kavaklımeşe Korusu Tabiat Parkı,Kırklareli,Merkez,35.55,2011,KIR25,outside,yes,way/280965711,
+Nature conservation area (Law No. 2873),Beykoz Göknarlık Tabiatı Koruma Alanı,İstanbul,Beykoz,46,1987,IST25,inside,no,,
+Nature conservation area (Law No. 2873),Kasatura Körfezi Tabiatı Koruma Alanı,Kırklareli,Vize,329,1987,KIR25,outside,yes,relation/1717368,
+Nature conservation area (Law No. 2873),Kazdağı Göknarı Tabiatı Koruma Alanı,Balıkesir,Edremit,254.17,1988,BAL25,outside,yes,relation/1717361,
+Natural monument (Law No. 2873),Subaşı Havuzlar Çınarı Tabiat Anıtı,İstanbul,Çatalca,0.25,1995,IST25,inside,no,,
+Natural monument (Law No. 2873),Doğançay Şelalesi Tabiat Anıtı,Sakarya,—,,,SAK25,inside,no,,
+Natural monument (Law No. 2873),Karagöl Yaylası Sarıçam Tabiat Anıtı,Sakarya,Taraklı,,2015,SAK25,inside,no,,
+Natural monument (Law No. 2873),Ulumeşe Tabiat Anıtı,Sakarya,Hendek,,,SAK25,outside,no,,
+Wildlife development area (Law No. 4915),Acarlar Longozu (Kaynarca Acarlar Gölü) Yaban Hayatı Geliştirme Sahası,Sakarya,"Kaynarca, Karasu",2517,2006,SAK25,inside,yes,way/1353138693,
+Wildlife development area (Law No. 4915),Göynük Kapıormanı Yaban Hayatı Geliştirme Sahası,"Bolu, Sakarya","Göynük, Taraklı",21896.2,,SAK25,outside,yes,way/1353138494,
+Wildlife development area (Law No. 4915),Sarıyer Feneryolu Yaban Hayatı Geliştirme Sahası,İstanbul,Sarıyer,,,IST24,inside,yes,way/1353138502,named in the report as the area containing Marmaracık Koyu Nature Park
+Wildlife development area (Law No. 4915),Çatalca Çilingoz Yaban Hayatı Geliştirme Sahası,İstanbul,Çatalca,,,BKK2018,inside,yes,relation/20216898,extends north of the analysis window
+Ramsar site (wetland of international importance),Kuş (Manyas) Gölü,Balıkesir,"Bandırma, Gönen, Manyas",20400,1994,BAL25,inside,yes,wdpa/95403,Kuşcenneti National Park lies within the wetland boundary; one joint management plan
+Ramsar site (wetland of international importance),Uluabat Gölü,Bursa,"Karacabey, Mustafakemalpaşa, Nilüfer",,1998,BUR24,inside,yes,wdpa/166756; relation/1715013,
+Wetland of national importance (Wetlands Regulation),Kocaçay Deltası Sulak Alanı,Bursa,Karacabey,17022,2018,BUR24,inside,yes,relation/16382124,
+Wetland of national importance (Wetlands Regulation),İznik Gölü Sulak Alanı,Bursa,"İznik, Orhangazi",61606,2018,BUR24,inside,no,,
+Wetland of national importance (Wetlands Regulation),Acarlar Longozu Sulak Alanı,Sakarya,"Karasu, Kaynarca",17528,2019,SAK25,inside,yes,relation/16262960,
+Wetland of national importance (Wetlands Regulation),Gönen Deltası Sulak Alanı,Balıkesir,"Bandırma, Gönen",9770.85,2016,BAL25,inside,no,,
+Wetland of national importance (Wetlands Regulation),Meriç Deltası Sulak Alanı,Edirne,"Enez, İpsala",29046,,EDI25,inside,no,,"Gala Gölü National Park, which is in the inventory, lies within it"
+Wetland of national importance (Wetlands Regulation),Gökçeada Lagünü Sulak Alanı,Çanakkale,Gökçeada,3491,,CAN25,outside,no,,
+Wetland of local importance (Wetlands Regulation),İzmit Körfezi Sulak Alanı,Kocaeli,İzmit,446,2021,KOC24,inside,no,,
+Wetland of local importance (Wetlands Regulation),Hersek Lagünü,Yalova,Altınova,167,2016,YAL25,inside,no,,
+Wetland of local importance (Wetlands Regulation),Melen Gölü,Tekirdağ,"Süleymanpaşa, Şarköy",15,2023,TEK25,inside,no,,
+Wetland of local importance (Wetlands Regulation),Beşgöller,Bilecik,Gölpazarı,25.41,2025,BIL25,inside,no,,inside the window but outside the 128 district units
+Wetland of local importance (Wetlands Regulation),Çardak Lagünü,Çanakkale,—,,,CAN25,inside,no,,also a first-degree natural site
+Wetland of local importance (Wetlands Regulation),Kumkale Deltası,Çanakkale,Merkez,,,CAN25,inside,no,,
+Wetland of local importance (Wetlands Regulation),Suvla Tuz Gölü,Çanakkale,—,4998.31,2025,CAN25,inside,no,,within the Gallipoli Historical Site
+Wetland of local importance (Wetlands Regulation),Kavak Deltası,Çanakkale,Gelibolu,3679.66,2025,CAN25,inside,no,,
+Wetland of local importance (Wetlands Regulation),Şeytan Sofrası,Balıkesir,Ayvalık,17,2017,BAL25,outside,no,,
+Wetland of local importance (Wetlands Regulation),Karakoç Deresi,Balıkesir,Ayvalık,38,2017,BAL25,outside,no,,
+Wetland of local importance (Wetlands Regulation),Akçay Sazlıkları,Balıkesir,Edremit,,2022,BAL25,outside,no,,
+Special Environmental Protection Area (Decree-Law No. 383),Marmara Denizi ve Adalar Özel Çevre Koruma Bölgesi,seven provinces on the Sea of Marmara,—,1224033.02,2021,PD4758,inside,yes,relation/19349776,area as given in the Çanakkale report for the 2024 boundary
+Special Environmental Protection Area (Decree-Law No. 383),Saros Körfezi Özel Çevre Koruma Bölgesi,"Çanakkale, Edirne",—,72984.1,2010,BKK2010,inside,yes,way/1414475936,

@@ -20,24 +20,27 @@ GeoTIFF, GeoPackage and Shapefile readers in `geo.py` / `shp.py`.
 | Districts | main pipeline | 128 district polygons with results, custom Albers CRS | — (see `config.py`) |
 | Land cover | ESA WorldCover 2021 v200, 10 m (Zanaga et al., 2022; CC BY 4.0) | tiles N39E024, N39E027, N39E030 from `https://esa-worldcover.s3.eu-central-1.amazonaws.com/v200/2021/map/ESA_WorldCover_10m_2021_v200_<TILE>_Map.tif` | `ESA_WorldCover_10m_2021_v200_<TILE>_Map.tif` |
 | Protected areas (international) | WDPA, October 2026 (UNEP-WCMC & IUCN) | country download for Türkiye (shapefile) from protectedplanet.net, unzip the three inner archives | `wdpa/WDPA_*_TUR_shp_0/`, `_1/`, `_2/` |
-| Protected areas (national) | OpenStreetMap, Overpass API, October 2026 (ODbL) | run the query below in overpass-turbo.eu and export as GeoJSON | `osm_protected_areas.geojson` |
+| Protected areas (national) | OpenStreetMap, Overpass API, 18 October 2026 (ODbL) | archived in `data/protected_areas/` (see below) | `osm_protected_areas.geojson` |
 | Settlement 2016–2026 | WSF Tracker (Marconcini & Metz-Marconcini, 2026; CC BY 4.0) | `python wsf_extract.py` (needs `xarray zarr obstore`) | `wsf_tracker_marmara.npz` |
 
-Overpass query used for the protected areas (the eleven provinces of the region):
+The protected-area export used in the paper is archived in `data/protected_areas/osm_protected_areas_20261018.geojson` (overpass turbo, 18 October 2026, timestamp 2026-10-18T19:23:43Z). Its selection is reproduced by the following query, run for a bounding box enclosing the eleven provinces (about 25.7–31.0° E, 39.1–42.1° N); the query text of the original export was not stored. Release v1.2.1 printed here a query restricted to the province areas, which does not reproduce the export (the export contains six sites in Bulgaria and Greece).
 
 ```
 [out:json][timeout:180];
-area["ISO3166-2"~"^TR-(10|11|16|17|22|34|39|41|54|59|77)$"]["admin_level"="4"]->.marmara;
 (
-  way["boundary"~"^(protected_area|national_park)$"](area.marmara);
-  relation["boundary"~"^(protected_area|national_park)$"](area.marmara);
-  way["leisure"="nature_reserve"](area.marmara);
-  relation["leisure"="nature_reserve"](area.marmara);
-  way["protection_title"](area.marmara);
-  relation["protection_title"](area.marmara);
+  way["boundary"="protected_area"]({{bbox}});
+  relation["boundary"="protected_area"]({{bbox}});
+  way["boundary"="national_park"]({{bbox}});
+  relation["boundary"="national_park"]({{bbox}});
+  way["leisure"="nature_reserve"]({{bbox}});
+  relation["leisure"="nature_reserve"]({{bbox}});
 );
-out body; >; out skel qt;
+out body;
+>;
+out skel qt;
 ```
+
+The verified inventory of the revised paper (Table 9) is built by the scripts in `protected_areas/`, which supersede the protected-area part of `pa_osm.py`.
 
 `pa_osm.py` excludes recreation areas and urban forests (name matching
 "mesire", "kent ormanı", research forests) and sites outside Türkiye, and

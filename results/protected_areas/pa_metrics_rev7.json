@@ -1,0 +1,518 @@
+{
+ "table9": {
+  "as_published_105": {
+   "inside": {
+    "land_pct": 3.559944283635648,
+    "valid": 4207,
+    "valid_pct": 4.775146988717623,
+    "mean": 0.09008921682834625,
+    "max": 0.9657196402549744,
+    "mass_pct": 3.523010899778662,
+    "high": 3,
+    "high_pct": 0.14895729890764647,
+    "cells_region": 27547,
+    "km2_region_land": 1718.75
+   },
+   "within1km": {
+    "land_pct": 4.90133128970956,
+    "valid": 6429,
+    "valid_pct": 7.2972236725613495,
+    "mean": 0.09716755151748657,
+    "max": 1.0,
+    "mass_pct": 5.806752826545155,
+    "high": 51,
+    "high_pct": 2.53227408142999,
+    "cells_region": 37997,
+    "km2_region_land": 2366.375
+   },
+   "within3km": {
+    "land_pct": 8.261400883383992,
+    "valid": 11863,
+    "valid_pct": 13.465074572654423,
+    "mean": 0.10839822143316269,
+    "max": 1.0,
+    "mass_pct": 11.953231866888244,
+    "high": 227,
+    "high_pct": 11.271102284011917,
+    "cells_region": 64008,
+    "km2_region_land": 3988.625
+   }
+  },
+  "verified_77": {
+   "inside": {
+    "land_pct": 3.527581153784415,
+    "valid": 4134,
+    "valid_pct": 4.692288483802865,
+    "mean": 0.09011592715978622,
+    "max": 0.9657196402549744,
+    "mass_pct": 3.462905881136549,
+    "high": 3,
+    "high_pct": 0.14895729890764647,
+    "cells_region": 27297,
+    "km2_region_land": 1703.125
+   },
+   "within1km": {
+    "land_pct": 4.8415242257444815,
+    "valid": 6218,
+    "valid_pct": 7.0577285419173235,
+    "mean": 0.09586232155561447,
+    "max": 1.0,
+    "mass_pct": 5.540734057982132,
+    "high": 51,
+    "high_pct": 2.53227408142999,
+    "cells_region": 37533,
+    "km2_region_land": 2337.5
+   },
+   "within3km": {
+    "land_pct": 8.07550706551851,
+    "valid": 11035,
+    "valid_pct": 12.525254818278814,
+    "mean": 0.10629037767648697,
+    "max": 1.0,
+    "mass_pct": 10.902722058004281,
+    "high": 203,
+    "high_pct": 10.079443892750744,
+    "cells_region": 62571,
+    "km2_region_land": 3898.875
+   }
+  },
+  "verified_plus_unnamed": {
+   "inside": {
+    "land_pct": 3.5574846857669544,
+    "valid": 4206,
+    "valid_pct": 4.774011940705091,
+    "mean": 0.09010488539934158,
+    "max": 0.9657196402549744,
+    "mass_pct": 3.522785946716409,
+    "high": 3,
+    "high_pct": 0.14895729890764647,
+    "cells_region": 27528,
+    "km2_region_land": 1717.5625
+   },
+   "within1km": {
+    "land_pct": 4.8839846521093,
+    "valid": 6390,
+    "valid_pct": 7.252956800072643,
+    "mean": 0.09714192897081375,
+    "max": 1.0,
+    "mass_pct": 5.770005765152679,
+    "high": 51,
+    "high_pct": 2.53227408142999,
+    "cells_region": 37863,
+    "km2_region_land": 2358.0
+   },
+   "within3km": {
+    "land_pct": 8.193179405657594,
+    "valid": 11647,
+    "valid_pct": 13.219904201947742,
+    "mean": 0.10551771521568298,
+    "max": 1.0,
+    "mass_pct": 11.423734909365646,
+    "high": 203,
+    "high_pct": 10.079443892750744,
+    "cells_region": 63480,
+    "km2_region_land": 3955.6875
+   }
+  },
+  "verified_without_natural_sites": {
+   "inside": {
+    "land_pct": 3.416510892134983,
+    "valid": 3947,
+    "valid_pct": 4.480034505459581,
+    "mean": 0.08969245105981827,
+    "max": 0.9657196402549744,
+    "mass_pct": 3.290725729329032,
+    "high": 3,
+    "high_pct": 0.14895729890764647,
+    "cells_region": 26439,
+    "km2_region_land": 1649.5
+   },
+   "within1km": {
+    "land_pct": 4.647604351675892,
+    "valid": 5850,
+    "valid_pct": 6.640030873305941,
+    "mean": 0.09086404740810394,
+    "max": 1.0,
+    "mass_pct": 4.941019973607928,
+    "high": 23,
+    "high_pct": 1.1420059582919564,
+    "cells_region": 36013,
+    "km2_region_land": 2243.875
+   },
+   "within3km": {
+    "land_pct": 7.780873131352882,
+    "valid": 10277,
+    "valid_pct": 11.664888424780369,
+    "mean": 0.09681298583745956,
+    "max": 1.0,
+    "mass_pct": 9.248442768809207,
+    "high": 96,
+    "high_pct": 4.766633565044687,
+    "cells_region": 60269,
+    "km2_region_land": 3756.625
+   }
+  }
+ },
+ "groups": {
+  "NP": {
+   "land_pct": 1.1302499469244671,
+   "valid": 971,
+   "valid_pct": 1.102131620167533,
+   "mean": 0.10335873067378998,
+   "max": 0.4885851740837097,
+   "mass_pct": 0.9328999226320323,
+   "high": 0,
+   "high_pct": 0.0,
+   "cells_region": 8740,
+   "km2_region_land": 545.6875,
+   "label": "National parks",
+   "polygons": 6,
+   "polygons_in_region": 4,
+   "polygons_with_valid": 2,
+   "sites": 6
+  },
+  "NatP": {
+   "land_pct": 0.16505196224128915,
+   "valid": 454,
+   "valid_pct": 0.5153117976890422,
+   "mean": 0.06485198438167572,
+   "max": 0.9657196402549744,
+   "mass_pct": 0.27368296974602013,
+   "high": 3,
+   "high_pct": 0.14895729890764647,
+   "cells_region": 1275,
+   "km2_region_land": 79.6875,
+   "label": "Nature parks",
+   "polygons": 34,
+   "polygons_in_region": 25,
+   "polygons_with_valid": 14,
+   "sites": 33
+  },
+  "WDA": {
+   "land_pct": 1.0172378974839609,
+   "valid": 764,
+   "valid_pct": 0.8671766815736306,
+   "mean": 0.09194386750459671,
+   "max": 0.4285756051540375,
+   "mass_pct": 0.6529573254339274,
+   "high": 0,
+   "high_pct": 0.0,
+   "cells_region": 7886,
+   "km2_region_land": 491.125,
+   "label": "Wildlife development areas",
+   "polygons": 7,
+   "polygons_in_region": 5,
+   "polygons_with_valid": 4,
+   "sites": 7
+  },
+  "WET": {
+   "land_pct": 0.9244204410706242,
+   "valid": 196,
+   "valid_pct": 0.22246941045606228,
+   "mean": 0.03260413929820061,
+   "max": 0.10553495585918427,
+   "mass_pct": 0.05940150843481506,
+   "high": 0,
+   "high_pct": 0.0,
+   "cells_region": 7162,
+   "km2_region_land": 446.3125,
+   "label": "Ramsar sites and wetlands of national importance",
+   "polygons": 5,
+   "polygons_in_region": 5,
+   "polygons_with_valid": 3,
+   "sites": 4
+  },
+  "HIST": {
+   "land_pct": 0.6923120737775799,
+   "valid": 1580,
+   "valid_pct": 1.7933758597988696,
+   "mean": 0.09381373971700668,
+   "max": 0.5397943258285522,
+   "mass_pct": 1.3778190675230912,
+   "high": 0,
+   "high_pct": 0.0,
+   "cells_region": 5358,
+   "km2_region_land": 334.25,
+   "label": "Gallipoli Historical Site and Troy World Heritage property",
+   "polygons": 2,
+   "polygons_in_region": 2,
+   "polygons_with_valid": 2,
+   "sites": 2
+  },
+  "NS": {
+   "land_pct": 0.11107026164943222,
+   "valid": 187,
+   "valid_pct": 0.2122539783432839,
+   "mean": 0.09905422478914261,
+   "max": 0.5733374357223511,
+   "mass_pct": 0.1721802227258851,
+   "high": 0,
+   "high_pct": 0.0,
+   "cells_region": 858,
+   "km2_region_land": 53.625,
+   "label": "Natural sites (Marmara Island, Erdek and Bandırma only)",
+   "polygons": 20,
+   "polygons_in_region": 12,
+   "polygons_with_valid": 8,
+   "sites": 18
+  },
+  "NCA": {
+   "land_pct": 0.0,
+   "valid": 0,
+   "valid_pct": 0.0,
+   "mean": null,
+   "max": null,
+   "mass_pct": 0.0,
+   "high": 0,
+   "high_pct": 0.0,
+   "cells_region": 0,
+   "km2_region_land": 0.0,
+   "label": "Nature conservation areas",
+   "polygons": 3,
+   "polygons_in_region": 0,
+   "polygons_with_valid": 0,
+   "sites": 3
+  }
+ },
+ "overlap": {
+  "cells_ge1": 27790,
+  "cells_ge2": 4129,
+  "region_land_ge1": 27250,
+  "region_land_ge2": 3961,
+  "valid_ge1": 4134,
+  "valid_ge2": 18,
+  "high_ge2": 0,
+  "pairs": [
+   {
+    "a": "NP",
+    "b": "WET",
+    "cells": 3245,
+    "region_land": 3245,
+    "valid": 0
+   },
+   {
+    "a": "NP",
+    "b": "HIST",
+    "cells": 2,
+    "region_land": 2,
+    "valid": 2
+   },
+   {
+    "a": "WDA",
+    "b": "WET",
+    "cells": 882,
+    "region_land": 714,
+    "valid": 16
+   }
+  ],
+  "polygon_level": {
+   "cells_ge1": 27790,
+   "cells_ge2": 7183,
+   "valid_ge1": 4134,
+   "valid_ge2": 198,
+   "region_land_ge1": 27250,
+   "region_land_ge2": 7015
+  }
+ },
+ "marine": {
+  "relation/19349776": {
+   "land_pct": 1.0984046271508536,
+   "valid": 3838,
+   "valid_pct": 4.35631427209371,
+   "mean": 0.1823267638683319,
+   "max": 1.0,
+   "mass_pct": 6.504651972592694,
+   "high": 212,
+   "high_pct": 10.526315789473685,
+   "cells_region": 9194,
+   "km2_region_land": 530.3125,
+   "name": "Marmara Denizi ve Adalar Özel Çevre Koruma Bölgesi",
+   "overlap_terr_cells": 1559,
+   "overlap_terr_region_land": 1370,
+   "overlap_terr_valid": 209,
+   "overlap_terr_high": 3
+  },
+  "way/1414475936": {
+   "land_pct": 0.37877807177883294,
+   "valid": 1008,
+   "valid_pct": 1.1441283966311775,
+   "mean": 0.09010095149278641,
+   "max": 0.47600382566452026,
+   "mass_pct": 0.8442257232470727,
+   "high": 0,
+   "high_pct": 0.0,
+   "cells_region": 2968,
+   "km2_region_land": 182.875,
+   "name": "Saros Körfezi Özel Çevre Koruma Bölgesi",
+   "overlap_terr_cells": 0,
+   "overlap_terr_region_land": 0,
+   "overlap_terr_valid": 0,
+   "overlap_terr_high": 0
+  },
+  "way/1550497166": {
+   "land_pct": 0.0,
+   "valid": 4,
+   "valid_pct": 0.0045401920501237205,
+   "mean": 0.1462438702583313,
+   "max": 0.19888731837272644,
+   "mass_pct": 0.005437588274219791,
+   "high": 0,
+   "high_pct": 0.0,
+   "cells_region": 8,
+   "km2_region_land": 0.0,
+   "name": "Kuzey Ege Deniz Milli Parkı",
+   "overlap_terr_cells": 2,
+   "overlap_terr_region_land": 0,
+   "overlap_terr_valid": 1,
+   "overlap_terr_high": 0
+  }
+ },
+ "comparison": {
+  "NP": {
+   "listed_11_provinces": 7,
+   "in_window": 5,
+   "in_inventory": 5,
+   "missing": [],
+   "area_in_window_ha": 223475.09,
+   "area_in_inventory_ha": 223475.09,
+   "area_unknown": 0
+  },
+  "NatP": {
+   "listed_11_provinces": 59,
+   "in_window": 50,
+   "in_inventory": 28,
+   "missing": [
+    "Avcıkoru Tabiat Parkı",
+    "Dilburnu Tabiat Parkı",
+    "Fatih Sultan Mehmet Tabiat Parkı",
+    "Hacetderesi Tabiat Parkı",
+    "Marmaracık Koyu Tabiat Parkı",
+    "Mihrabat Tabiat Parkı",
+    "Kağıthane Hasdal Tabiat Parkı",
+    "Gaziler Dağı Tabiat Parkı",
+    "Eriklitepe Tabiat Parkı",
+    "İl Ormanı Tabiat Parkı",
+    "Poyrazlar Tabiat Parkı",
+    "Suuçtu Tabiat Parkı",
+    "Delmece Yaylası Tabiat Parkı",
+    "Harmankaya Tabiat Parkı",
+    "Ortaburun Tabiat Parkı",
+    "Karlık Yaylası Tabiat Parkı",
+    "Kınık Şelalesi Tabiat Parkı",
+    "Erikli Tabiat Parkı",
+    "Denizgöründü Tabiat Parkı",
+    "Kartaltepe Tabiat Parkı",
+    "Gökçetepe Tabiat Parkı",
+    "Vakıf Tabiat Parkı"
+   ],
+   "area_in_window_ha": 10325.56,
+   "area_in_inventory_ha": 7736.06,
+   "area_unknown": 2
+  },
+  "NCA": {
+   "listed_11_provinces": 3,
+   "in_window": 1,
+   "in_inventory": 0,
+   "missing": [
+    "Beykoz Göknarlık Tabiatı Koruma Alanı"
+   ],
+   "area_in_window_ha": 46,
+   "area_in_inventory_ha": 0,
+   "area_unknown": 0
+  },
+  "NM": {
+   "listed_11_provinces": 4,
+   "in_window": 3,
+   "in_inventory": 0,
+   "missing": [
+    "Subaşı Havuzlar Çınarı Tabiat Anıtı",
+    "Doğançay Şelalesi Tabiat Anıtı",
+    "Karagöl Yaylası Sarıçam Tabiat Anıtı"
+   ],
+   "area_in_window_ha": 0.25,
+   "area_in_inventory_ha": 0,
+   "area_unknown": 2
+  },
+  "WDA": {
+   "listed_11_provinces": 4,
+   "in_window": 3,
+   "in_inventory": 3,
+   "missing": [],
+   "area_in_window_ha": 2517,
+   "area_in_inventory_ha": 2517,
+   "area_unknown": 2
+  },
+  "RAM": {
+   "listed_11_provinces": 2,
+   "in_window": 2,
+   "in_inventory": 2,
+   "missing": [],
+   "area_in_window_ha": 20400,
+   "area_in_inventory_ha": 20400,
+   "area_unknown": 1
+  },
+  "WETN": {
+   "listed_11_provinces": 6,
+   "in_window": 5,
+   "in_inventory": 2,
+   "missing": [
+    "İznik Gölü Sulak Alanı",
+    "Gönen Deltası Sulak Alanı",
+    "Meriç Deltası Sulak Alanı"
+   ],
+   "area_in_window_ha": 134972.85,
+   "area_in_inventory_ha": 34550,
+   "area_unknown": 0
+  },
+  "WETL": {
+   "listed_11_provinces": 11,
+   "in_window": 8,
+   "in_inventory": 0,
+   "missing": [
+    "İzmit Körfezi Sulak Alanı",
+    "Hersek Lagünü",
+    "Melen Gölü",
+    "Beşgöller",
+    "Çardak Lagünü",
+    "Kumkale Deltası",
+    "Suvla Tuz Gölü",
+    "Kavak Deltası"
+   ],
+   "area_in_window_ha": 9331.380000000001,
+   "area_in_inventory_ha": 0,
+   "area_unknown": 2
+  },
+  "SEPA": {
+   "listed_11_provinces": 2,
+   "in_window": 2,
+   "in_inventory": 2,
+   "missing": [],
+   "area_in_window_ha": 1297017.12,
+   "area_in_inventory_ha": 1297017.12,
+   "area_unknown": 0
+  }
+ },
+ "area_agreement": {
+  "n": 44,
+  "median": 103.28143283395845,
+  "within25": 25,
+  "big_n": 22,
+  "big_median": 101.57532334151281,
+  "big_within25": 20,
+  "big_min": 77.65403942570647,
+  "big_max": 131.18092310826336,
+  "small_n": 22,
+  "small_median": 123.2191677536397,
+  "small_within25": 5,
+  "small_min": 18.981651821930775,
+  "small_max": 589.7766924467658
+ },
+ "counts": {
+  "records": 124,
+  "retained": 80,
+  "retained_terrestrial": 77,
+  "excluded": 44,
+  "terrestrial_in_region": 53,
+  "terrestrial_with_valid": 33
+ }
+}
