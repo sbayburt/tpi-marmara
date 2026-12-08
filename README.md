@@ -3,7 +3,7 @@
 Reproducible workflow for the paper:
 
 > **A Reproducible Tourism Pressure Index (TPI) from Open Geospatial Data: Methodology and Application to the Marmara Region, Türkiye**
-> Serdar Bayburt, Gürcan Büyüksalih, Cem Gazioğlu (2026)
+> Serdar Bayburt, İrşad Bayırhan, Gürcan Büyüksalih, Cem Gazioğlu (2026)
 
 This repository contains the complete, script-based production chain used to build the
 Tourism Pressure Index (TPI) for the Marmara Region of Türkiye at 250 m resolution, together
@@ -53,8 +53,11 @@ tpi-marmara/
 │
 ├── figures/                      ← figures written by the scripts (PNG, 300 dpi)
 ├── results/                      ← tables and text summaries written by the scripts
-└── docs/
-    └── data_sources.md           ← exact provenance of every input (Section 3.1)
+├── docs/
+│   └── data_sources.md           ← exact provenance of every input (Section 3.1)
+├── exposure/                     ← environmental exposure analysis (Section 4.5)
+├── protected_areas/              ← verified protected-area inventory and Table 9 (v1.3.0)
+└── figures/revision/             ← Figs. 1, 3, 5, 6 and 10 of the revised paper (v1.3.0)
 ```
 
 ---
@@ -98,12 +101,12 @@ centralised in `scripts/config.py` — edit there, not inside individual scripts
 | Stage | Operation | Key parameters |
 |-------|-----------|----------------|
 | Acquisition | OSM Overpass API + official Blue Flag list | 8 layers, n = 10,890 |
-| Pre-process | centroid extraction, reprojection, land mask | EPSG:32635 |
+| Pre-process | centre points of ways and relations (`out center`), reprojection, land mask | EPSG:32635 |
 | Density | Gaussian kernel density estimation | 250 m grid, σ = 750 m |
 | Normalise | 95th-percentile clip → rescale by that percentile → censor < 0.05 | per indicator |
 | Aggregate | weighted linear sum | Σ wᵢ = 1 |
 
-Indicator weights: hotels 0.25, beaches 0.20, restaurants/cafés 0.15, marinas 0.10,
+Indicator weights: hotels 0.25, beaches 0.20, restaurants 0.15, marinas 0.10,
 camping 0.10, museums 0.10, ferry piers 0.05, Blue Flag 0.05.
 
 ---
@@ -139,10 +142,9 @@ TPI surface and four open context layers (ESA WorldCover 2021, WDPA, OpenStreetM
 protected areas, WSF Tracker 2016–2026). See `exposure/README.md` for data acquisition
 and run order. The index pipeline in `scripts/` is unchanged from v1.1.0.
 
-## Environmental exposure analysis (paper Section 4.5)
+## Revision of the paper (v1.3.0)
 
-The `exposure/` folder reproduces the land-cover, coastal-band, protected-area and
-settlement-change analyses of Section 4.5 (Tables 6–10, Figure 10) from the published
-TPI surface and four open context layers (ESA WorldCover 2021, WDPA, OpenStreetMap
-protected areas, WSF Tracker 2016–2026). See `exposure/README.md` for data acquisition
-and run order. The index pipeline in `scripts/` is unchanged from v1.1.0.
+The `protected_areas/` folder rebuilds the verified protected-area inventory and Table 9 of the revised paper from the
+OpenStreetMap export of 18 October 2026 archived in `data/protected_areas/` (see `protected_areas/README.md`);
+`figures/revision/` contains the scripts of Figs. 1, 3, 5, 6 and 10 of the revised paper; `scripts/config.py` holds the
+exact OpenStreetMap filters and bounding box of the published layers. All changes are listed in `CHANGELOG.md`.
